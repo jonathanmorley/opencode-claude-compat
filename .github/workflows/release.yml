@@ -36,7 +36,7 @@ jobs:
       # Mint a short-lived, tightly-scoped GitHub App token (see
       # .github/chainguard/release.sts.yaml) instead of using the broad default
       # GITHUB_TOKEN or a long-lived PAT.
-      - uses: octo-sts/action@e20cb22032b86109b53842c4565c391246824bf5 # main
+      - uses: octo-sts/action@64b19f479202ef5540a8e74c1c8c074f29a4fe88 # main
         id: octo-sts
         with:
           scope: ${{ github.repository }}
